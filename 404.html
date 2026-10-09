@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Sidan hittades inte | Bit-Chon Consulting</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#080C14;--bg3:#111827;--blue:#1E6FFF;--blue-dim:#1458CC;--blue-glow:rgba(30,111,255,0.18);--white:#FFFFFF;--grey:#8892A4;--grey2:#4B5563;--border:rgba(255,255,255,0.07)}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--white);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:2rem 5vw}
+.box{max-width:620px;text-align:center}
+.code{font-family:'Space Grotesk',sans-serif;font-size:clamp(4rem,12vw,7rem);font-weight:800;letter-spacing:-3px;line-height:1;color:var(--blue)}
+h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:800;letter-spacing:-1px;margin:1rem 0 1rem}
+p{font-size:.97rem;color:var(--grey);line-height:1.75;margin-bottom:2rem}
+.actions{display:flex;gap:.85rem;justify-content:center;flex-wrap:wrap;margin-bottom:3rem}
+.btn-primary{display:inline-flex;align-items:center;background:var(--blue);color:var(--white);padding:.7rem 1.5rem;border-radius:8px;font-size:.875rem;font-weight:600;text-decoration:none;transition:background .2s,box-shadow .2s}
+.btn-primary:hover{background:var(--blue-dim);box-shadow:0 0 24px var(--blue-glow)}
+.btn-ghost{display:inline-flex;align-items:center;color:var(--grey);padding:.7rem 1.5rem;border-radius:8px;border:1px solid var(--border);font-size:.875rem;font-weight:500;text-decoration:none;transition:color .2s,border-color .2s}
+.btn-ghost:hover{color:var(--white);border-color:rgba(255,255,255,.2)}
+.links{list-style:none;display:flex;flex-direction:column;gap:.75rem;border-top:1px solid var(--border);padding-top:2rem}
+.links a{font-size:.87rem;color:var(--grey);text-decoration:none;transition:color .2s}
+.links a:hover{color:var(--white)}
+</style>
+</head>
+<body>
+<main class="box">
+  <div class="code">404</div>
+  <h1>Sidan kunde inte hittas</h1>
+  <p>Adressen finns inte eller har flyttats. Gå tillbaka till startsidan eller kontakta oss så hjälper vi dig vidare.</p>
+  <div class="actions">
+    <a href="/" class="btn-primary">Till startsidan</a>
+    <a href="/#kontakt" class="btn-ghost">Kontakta oss</a>
+  </div>
+  <ul class="links">
+    <li><a href="/#tjanster">Våra tjänster</a></li>
+    <li><a href="/#systerskap">Digital Systerskap</a></li>
+    <li><a href="/#kommuner">Kommuner</a></li>
+    <li><a href="/#faq">Vanliga frågor</a></li>
+  </ul>
+</main>
+</body>
+</html>
